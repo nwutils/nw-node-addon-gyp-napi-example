@@ -5,11 +5,11 @@
   "private": true,
   "gypfile": false,
   "devDependencies": {
-    "@nwutils/doctor": "^0.1.4",
-    "cmake-js": "^8.0.0",
+    "@nwutils/doctor": "^0.1.6",
+    "cmake-js": "^9.0.0",
     "koffi": "^3.3.8",
     "nan": "^2.30.0",
-    "node-gyp": "^13.1.0",
+    "node-gyp": "^13.2.0",
     "nw": "^0.120.0",
     "selenium-webdriver": "^4.54.0",
     "vitest": "^5.1.2"
